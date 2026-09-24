@@ -1,1 +1,1 @@
-My idea is this
+I have a gross idea for my PDAP that relates to my experience as a male at Carleton. That idea is which of the men's restrooms smell the most like pee at Carleton. I would have to look at cleaning schedules for each building to be able to collect data on the right days of the week for each building. I could map out which bathroom smell the worst according to building and note that buildings amount of classrooms and the building materials of each bathrrom.
