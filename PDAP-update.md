@@ -22,6 +22,35 @@ Week 8 For this week I Looked up each building and additions architecture type w
 https://www.cuhaci.com/carleton-university-hm-tory-building 
 https://recl.ca/portfolio/institutional/hm-tory-building-carleton-university/ 
 https://www.capitalmodern.ca/modern-places/southam-hall/
+
+Week 10 F
+
+Ifor my PDAP I will look at how the campus has chnged over time and then relate that back to societal changes.
+How Will I display this? I need to start considering how I will present this information and other thisg once I have gathered all of it which has been challenging.
+I have been told by arrhcitecture students that non of the buildings really have an architechtural style to them but I will mostly be going off of what the architecture companies that did the work are known for and older photoes for additions.
+I will make a new repository to hold all of my information.
+there is no rubric for my PDAP that I could find but 
+I need to to this:
+
+define a question of interest to you: How have the buildings on campus cahnged over tiam and how does that relate to changing world views and stylistic choices etc.
+
+show how you have designed and built a data collection strategy/tool Kobo tool box?
+I will look into diff exercises that I have don to see if there is something else that I can use to collect data, Using Kobotoolbox seems like it would be too simple.
+I will try to incorporate one thing from each module into my representation of that data That is what i'm supposed to do I bet.
+collect with kobotool box talk abou the ethics of that etc.
+Then compound and analyze the data using stuff from module 2
+Then I will present that data using a simple point and click style game showcasing how Carleton evolves.
+I think I will make the game through the perspective of one person going through their life as Carleton advances so that I can relate it back to the culture changes and the school. Ill put it over multiple life spans to be realistic or something like that.
+
+collect data and transform it
+How do I transform data? also something to look into.
+build a one-page website to communicate your findings
+
+document 1,2,3,4 and your choices/issues encountered and associated implications in a paradata.md document.
+associated implications. I should have known I need to relate this back to my experiences with this class as a whole.
+The website is supposed to be one page long. I am not extactly sure how 
+I wish that I had looked at this before I collected all of my data
+
 https://carleton.ca/campus/buildings/social-sciences-research-building/ 
 https://provencherroy.ca/en/projects/canal-academic-building-universite-carleton 
 https://apt613.ca/architecture-photos-carleton/ 
