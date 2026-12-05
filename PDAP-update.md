@@ -5,23 +5,10 @@ Week 7
 For this week I have researched the history of carletons buildings and put together a list of when each building was built, and what additions have been done and their reasons for thos additions if I could find them which i have put onto an excel spreadsheet attached to this repository. I have found that I hace started to look at the campus differently after I started this, I usually walk by the EDC to get to the train station and I only now have noticed the difference between the EDC and mackenzie
 https://www3.carleton.ca/calendars/archives/grad/9899/general/milestones.html 
 
-2000 CASE https://carleton.ca/engineering-design/about/history/ 
-
-Mac oddum library https://www.reddit.com/r/architecture/comments/w6zcki/macodrum_library_design_updates_over_six_decades/ 
-https://www.e-architect.com/canada/macodrum-library-carleton-university 
-https://dsai.ca/projects/macodrum-library-expansion-and-renovation/ 
-
-Sormont and dundas house
-https://housing.carleton.ca/buildings/dundas-house/
-https://carleton.ca/campus/buildings/stormont-dundas-house/ 
-
-https://carleton.ca/fmp/our-services/construction/major-capital-projects/archived-projects/ 
 
 Week 8 For this week I Looked up each building and additions architecture type with refrences. I have noticed that most of the additions and newer buildings are all made with environmental concerns in mind, each architecture company also tries to bring their own attempt to create spaces for communication and studying.
 
-https://www.cuhaci.com/carleton-university-hm-tory-building 
-https://recl.ca/portfolio/institutional/hm-tory-building-carleton-university/ 
-https://www.capitalmodern.ca/modern-places/southam-hall/
+
 
 Week 10 F
 
@@ -51,9 +38,10 @@ associated implications. I should have known I need to relate this back to my ex
 The website is supposed to be one page long. I am not extactly sure how 
 I wish that I had looked at this before I collected all of my data
 
-https://carleton.ca/campus/buildings/social-sciences-research-building/ 
-https://provencherroy.ca/en/projects/canal-academic-building-universite-carleton 
-https://apt613.ca/architecture-photos-carleton/ 
-https://www.montgomerysisam.com/project/carleton-university-arise-building/ 
-https://www.montgomerysisam.com/project/carleton-university-health-sciences-building-2/ 
+I have cllecetd my data on an excel spreadsheet. How do I transform this data? That I what I need to figure out. In a way I could do a Harris matrix With the bottom being the start of the Carleton campus with all of the top stuff being newer but I feel like that might just be odd. I would like to program a map with each of the buildings highlighted with a date or something but I dont know how. I do know that I need to transfrom my raw data somehow. I have a rough idea for a harris matrix but I dont like it as a trasformation of data. GIS stuff maybe? Maybe trasformin my data doesnt have to be that comlicated would viualising ay data in a graph count as transformation?
+To my understanding transforming data would be to display it in a way that would be easy to understand. I need a way to show how the carleton campus has changed over time and also how that cahnge relates to canadian socicioeconomic stuff and I think it would be nice to have a photo image in ther as well.
+If the second module for this course is about transfrming data what is the third module about?
+Module 3 is big picture thinking, how do we get this info out to the public about history? I thoiught I would get lucky and just have it be about more ways to transform data which it kind of is but not really.
+how also do I wonk in the cultural influences into this transformation? I just dont understand it at all.
+I think I am going to start with creating a little game thing because I cant think of what to do for the transformation of this data
 
