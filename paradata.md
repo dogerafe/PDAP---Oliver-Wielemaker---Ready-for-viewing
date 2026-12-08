@@ -42,3 +42,10 @@ Module 3 is big picture thinking, how do we get this info out to the public abou
 how also do I wonk in the cultural influences into this transformation? I just dont understand it at all.
 I think I am going to start with creating a little game thing because I cant think of what to do for the transformation of this data
 
+To transform my data I need to visualize it is what I have decided basically. To do this I have take inspiration from week 6 Where I will try and graph my data based on what variables I expect are correlated.
+To test my graph I have chosen to run date and the style of building that I numbered so that it is easier to add create a graph with and the results are not what I would like, they do not look like they show all of the information that I would want on them but I think a bar chart is the right direction for showing how the style of building has changed over the years. a Regular bar chart does not show much real change but I think that a stacked bar chart will.
+After I tried to make a stacked bar chart I had to look up how to do it but I think that it definetly looks better than a regulat bar chart but I think a grouped bar chart could look best.
+I wasted my time tyring to create a grouped bar chart, because of the amount of years all of the lies for the grouped bar chart are very skinny it is almost impossible to read.
+Because of my program I have access to statistical software I could see if there is a significant link between 2 variables using that software.
+
+
